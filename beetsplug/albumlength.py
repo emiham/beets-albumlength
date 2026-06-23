@@ -1,4 +1,5 @@
 from beets.dbcore import types
+from beets.library import Album
 from beets.plugins import BeetsPlugin
 
 
